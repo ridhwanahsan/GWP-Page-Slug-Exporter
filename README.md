@@ -1,6 +1,7 @@
 # GWP Page URL Exporter
 
 Export WordPress URLs as clean PHP snippets using `esc_url( home_url() )`. Simple, fast, and developer-friendly — with search, pagination, copy actions, and TXT exports. Works for pages, posts, and public custom post types; optionally include parent slugs in the path.
+<img width="1744" height="914" alt="image" src="https://github.com/user-attachments/assets/3914d7a4-d30f-4892-8438-1e7802bffa5e" />
 
 ## Features
 - Admin page: Dashboard → GWP Page Exporter
