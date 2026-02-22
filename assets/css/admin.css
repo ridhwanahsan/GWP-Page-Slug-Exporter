@@ -1,0 +1,24 @@
+/* Scoped styles for GWP Page URL Exporter */
+.gwp-wrap .gwp-actions {
+  margin: 12px 0;
+}
+.gwp-wrap .gwp-table .gwp-code-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.gwp-wrap .gwp-code {
+  width: 100%;
+  font-family: Consolas, Monaco, monospace;
+}
+.gwp-wrap .gwp-code-preview {
+  width: 100%;
+  font-family: Consolas, Monaco, monospace;
+}
+.gwp-wrap .gwp-copied {
+  background-color: #46b450;
+  color: #fff;
+}
+.gwp-wrap .gwp-slug {
+  cursor: pointer;
+}
